@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KataBox Queue</string>
+    <string name="app_subtitle">Optimized for Kata Box 2 · Android 5.1+</string>
+    <string name="mode_display">TV Display</string>
+    <string name="mode_counter">Counter Desk</string>
+    <string name="mode_kiosk">Get Ticket</string>
+    <string name="now_serving_title">NOW SERVING</string>
+    <string name="waiting_list_title">WAITING</string>
+    <string name="recent_title">RECENT</string>
+    <string name="counter_label">Please proceed to Counter %1$d</string>
+    <string name="waiting_for_call">Waiting for next call</string>
+    <string name="waiting_count">Waiting: %1$d</string>
+    <string name="no_waiting">No tickets waiting</string>
+    <string name="no_recent">No recent calls</string>
+    <string name="this_counter">Counter %1$d</string>
+    <string name="now_serving_status">Now serving: %1$s</string>
+    <string name="btn_next">NEXT</string>
+    <string name="btn_recall">RECALL</string>
+    <string name="btn_skip">SKIP</string>
+    <string name="btn_done">DONE</string>
+    <string name="btn_counter_down">Counter −</string>
+    <string name="btn_counter_up">Counter +</string>
+    <string name="btn_next_general">Next A · General</string>
+    <string name="btn_next_priority">Next B · Priority</string>
+    <string name="btn_next_payment">Next C · Payment</string>
+    <string name="btn_reset_day">Reset Day</string>
+    <string name="queue_empty">Queue is empty</string>
+    <string name="queue_full">Queue is full. Please wait.</string>
+    <string name="nothing_to_recall">Nothing to recall</string>
+    <string name="recalled">Recalled %1$s</string>
+    <string name="marked_done">Marked done</string>
+    <string name="called_ticket">Called %1$s → Counter %2$d</string>
+    <string name="day_reset">Day counters reset</string>
+    <string name="kiosk_title">Take a Number</string>
+    <string name="kiosk_hint">Select your service</string>
+    <string name="service_general">A · General</string>
+    <string name="service_priority">B · Priority</string>
+    <string name="service_payment">C · Payment</string>
+    <string name="your_ticket">Your ticket</string>
+    <string name="ticket_issued">Ticket %1$s (%2$s)</string>
+    <string name="specs_note">Kata Box 2 ready · minSdk 22 · low memory</string>
+    <string name="wifi_monitor_label">Phone Wi‑Fi monitor</string>
+    <string name="wifi_monitor_url">Open on phone: %1$s</string>
+    <string name="wifi_monitor_hint">Same Wi‑Fi as Kata Box · browser lang</string>
+</resources>

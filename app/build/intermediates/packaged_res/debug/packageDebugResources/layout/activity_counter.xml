@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtCounterId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/accent"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/text_primary"
+            android:textSize="24sp" />
+
+        <TextView
+            android:id="@+id/txtWaitingCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="18sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnNext"
+                style="@style/Widget.KataBox.Button"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_button_next"
+                android:text="@string/btn_next"
+                android:textSize="28sp" />
+
+            <Button
+                android:id="@+id/btnRecall"
+                style="@style/Widget.KataBox.Button"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="@string/btn_recall" />
+
+            <Button
+                android:id="@+id/btnSkip"
+                style="@style/Widget.KataBox.Button"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_button_warn"
+                android:text="@string/btn_skip" />
+
+            <Button
+                android:id="@+id/btnDone"
+                style="@style/Widget.KataBox.Button"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="@string/btn_done" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCounterDown"
+                style="@style/Widget.KataBox.Button"
+                android:layout_width="0dp"
+                android:layout_height="72dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="@string/btn_counter_down" />
+
+            <Button
+                android:id="@+id/btnCounterUp"
+                style="@style/Widget.KataBox.Button"
+                android:layout_width="0dp"
+                android:layout_height="72dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="@string/btn_counter_up" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnNextGeneral"
+                style="@style/Widget.KataBox.Button"
+                android:layout_width="0dp"
+                android:layout_height="72dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="@string/btn_next_general" />
+
+            <Button
+                android:id="@+id/btnNextPriority"
+                style="@style/Widget.KataBox.Button"
+                android:layout_width="0dp"
+                android:layout_height="72dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="@string/btn_next_priority" />
+
+            <Button
+                android:id="@+id/btnNextPayment"
+                style="@style/Widget.KataBox.Button"
+                android:layout_width="0dp"
+                android:layout_height="72dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="@string/btn_next_payment" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnReset"
+            style="@style/Widget.KataBox.Button"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_margin="6dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/btn_reset_day" />
+    </LinearLayout>
+</ScrollView>

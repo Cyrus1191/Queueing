@@ -1,0 +1,147 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.katabox.queueing"
+4    android:versionCode="1"
+5    android:versionName="1.0.0-katabox2" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="22"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:5:5-79
+12-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:6:5-76
+13-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:6:22-73
+14
+15    <uses-feature
+15-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:8:5-10:36
+16        android:name="android.hardware.touchscreen"
+16-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:9:9-52
+17        android:required="false" />
+17-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:10:9-33
+18    <uses-feature
+18-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:11:5-13:36
+19        android:name="android.software.leanback"
+19-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:12:9-49
+20        android:required="false" />
+20-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:13:9-33
+21
+22    <permission
+22-->[androidx.core:core:1.9.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\f48955bae0d9245584475a37c98620e7\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.katabox.queueing.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.9.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\f48955bae0d9245584475a37c98620e7\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.9.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\f48955bae0d9245584475a37c98620e7\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.katabox.queueing.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.9.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\f48955bae0d9245584475a37c98620e7\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.9.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\f48955bae0d9245584475a37c98620e7\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:15:5-55:19
+29        android:name="com.katabox.queueing.QueueApp"
+29-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:16:9-33
+30        android:allowBackup="false"
+30-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:17:9-36
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.9.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\f48955bae0d9245584475a37c98620e7\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+32        android:debuggable="true"
+33        android:extractNativeLibs="true"
+34        android:hardwareAccelerated="true"
+34-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:23:9-43
+35        android:icon="@drawable/ic_launcher"
+35-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:18:9-45
+36        android:label="@string/app_name"
+36-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:19:9-41
+37        android:largeHeap="false"
+37-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:20:9-34
+38        android:supportsRtl="true"
+38-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:21:9-35
+39        android:theme="@style/Theme.KataBoxQueue" >
+39-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:22:9-50
+40        <activity
+40-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:25:9-35:20
+41            android:name="com.katabox.queueing.ui.MainMenuActivity"
+41-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:26:13-48
+42            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize"
+42-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:29:13-94
+43            android:exported="true"
+43-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:27:13-36
+44            android:screenOrientation="landscape" >
+44-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:28:13-50
+45            <intent-filter>
+45-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:30:13-34:29
+46                <action android:name="android.intent.action.MAIN" />
+46-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:31:17-69
+46-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:31:25-66
+47
+48                <category android:name="android.intent.category.LAUNCHER" />
+48-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:32:17-77
+48-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:32:27-74
+49                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+49-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:33:17-86
+49-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:33:27-83
+50            </intent-filter>
+51        </activity>
+52        <activity
+52-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:37:9-42:97
+53            android:name="com.katabox.queueing.ui.DisplayActivity"
+53-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:38:13-47
+54            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize"
+54-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:42:13-94
+55            android:exported="false"
+55-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:39:13-37
+56            android:keepScreenOn="true"
+56-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:41:13-40
+57            android:screenOrientation="landscape" />
+57-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:40:13-50
+58        <activity
+58-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:44:9-48:97
+59            android:name="com.katabox.queueing.ui.CounterActivity"
+59-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:45:13-47
+60            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize"
+60-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:48:13-94
+61            android:exported="false"
+61-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:46:13-37
+62            android:screenOrientation="landscape" />
+62-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:47:13-50
+63        <activity
+63-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:50:9-54:97
+64            android:name="com.katabox.queueing.ui.KioskActivity"
+64-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:51:13-45
+65            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize"
+65-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:54:13-94
+66            android:exported="false"
+66-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:52:13-37
+67            android:screenOrientation="landscape" />
+67-->C:\JAVA\Queueing\app\src\main\AndroidManifest.xml:53:13-50
+68
+69        <provider
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\6529ff856ac0ad5106c7923487c04865\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+70            android:name="androidx.startup.InitializationProvider"
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\6529ff856ac0ad5106c7923487c04865\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+71            android:authorities="com.katabox.queueing.androidx-startup"
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\6529ff856ac0ad5106c7923487c04865\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+72            android:exported="false" >
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\6529ff856ac0ad5106c7923487c04865\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+73            <meta-data
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\6529ff856ac0ad5106c7923487c04865\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\6529ff856ac0ad5106c7923487c04865\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+75                android:value="androidx.startup" />
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\6529ff856ac0ad5106c7923487c04865\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+76            <meta-data
+76-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\d19f696f1b8ddf67ee9ba0a6464f9e3a\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+77                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+77-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\d19f696f1b8ddf67ee9ba0a6464f9e3a\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+78                android:value="androidx.startup" />
+78-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\MY PC\.gradle\caches\9.5.0\transforms\d19f696f1b8ddf67ee9ba0a6464f9e3a\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+79        </provider>
+80    </application>
+81
+82</manifest>

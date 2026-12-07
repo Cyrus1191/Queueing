@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textColor="@color/accent"
+        android:textSize="42sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/app_subtitle"
+        android:textColor="@color/text_secondary"
+        android:textSize="18sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnDisplay"
+            style="@style/Widget.KataBox.Button"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_margin="12dp"
+            android:layout_weight="1"
+            android:nextFocusRight="@id/btnCounter"
+            android:text="@string/mode_display"
+            android:textSize="26sp" />
+
+        <Button
+            android:id="@+id/btnCounter"
+            style="@style/Widget.KataBox.Button"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_margin="12dp"
+            android:layout_weight="1"
+            android:nextFocusLeft="@id/btnDisplay"
+            android:nextFocusRight="@id/btnKiosk"
+            android:text="@string/mode_counter"
+            android:textSize="26sp" />
+
+        <Button
+            android:id="@+id/btnKiosk"
+            style="@style/Widget.KataBox.Button"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_margin="12dp"
+            android:layout_weight="1"
+            android:nextFocusLeft="@id/btnCounter"
+            android:text="@string/mode_kiosk"
+            android:textSize="26sp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/wifi_monitor_label"
+        android:textColor="@color/accent"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtMonitorUrl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:textColor="@color/serving"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/wifi_monitor_hint"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/specs_note"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+</LinearLayout>
